@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Tasks</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation bar shared across all pages -->
+    <nav class="navbar">
+        <a href="/">🏠 Home</a>
+        <a href="/tasks" class="active">📋 Tasks</a>
+        <a href="/add">➕ Add Task</a>
+    </nav>
+
+    <main>
+
+        <!-- Page header with title and link to add a new task -->
+        <div class="row">
+            <h1>All Tasks</h1>
+            <a class="button" href="/add">Add Task</a>
+        </div>
+
+        <!-- Message area used to display success or error feedback -->
+        <p id="message" class="message"></p>
+
+        <!-- Container where all tasks are dynamically displayed -->
+        <ul id="taskList" class="taskList"></ul>
+
+    </main>
+
+    <!-- JavaScript file that loads and deletes tasks using GET and DELETE requests -->
+    <script src="/js/tasks.js"></script>
+
+</body>
+</html>

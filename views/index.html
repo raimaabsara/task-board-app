@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Task Board</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation bar shared across all pages -->
+    <nav class="navbar">
+        <a href="/">🏠 Home</a>
+        <a href="/tasks">📋 Tasks</a>
+        <a href="/add">➕ Add Task</a>
+    </nav>
+
+    <main>
+
+        <!-- Team illustration displayed on the home page -->
+        <img
+            src="/images/team.png"
+            alt="Team collaboration"
+            class="team-icon"
+        />
+
+        <!-- Page title -->
+        <h1>Team Task Board</h1>
+
+        <!-- Dashboard cards showing task summary statistics -->
+        <section class="cards">
+
+            <!-- Total number of tasks -->
+            <div class="card status-total">
+                <div class="label">📊 Total</div>
+                <div class="value" id="total">0</div>
+            </div>
+
+            <!-- Number of tasks with "To Do" status -->
+            <div class="card status-todo">
+                <div class="label">📝 To Do</div>
+                <div class="value" id="todo">0</div>
+            </div>
+
+            <!-- Number of tasks currently in progress -->
+            <div class="card status-inprogress">
+                <div class="label">⏳ In Progress</div>
+                <div class="value" id="inProgress">0</div>
+            </div>
+
+            <!-- Number of completed tasks -->
+            <div class="card status-done">
+                <div class="label">✅ Done</div>
+                <div class="value" id="done">0</div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- JavaScript file that loads dashboard data using a GET request -->
+    <script src="/js/dashboard.js"></script>
+
+</body>
+</html>

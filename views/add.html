@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Task</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation bar shared across all pages -->
+    <nav class="navbar">
+        <a href="/">🏠 Home</a>
+        <a href="/tasks">📋 Tasks</a>
+        <a href="/add" class="active">➕ Add Task</a>
+    </nav>
+
+    <main>
+        <h1>Add Task</h1>
+
+        <!-- Message area used to display success or error feedback -->
+        <p id="message" class="message"></p>
+
+        <!-- Form used to create a new task and send a POST request -->
+        <form id="taskForm" class="form">
+
+            <!-- Task title input -->
+            <label>
+                Title
+                <input
+                    id="title"
+                    type="text"
+                    placeholder="Enter task title..."
+                    required
+                />
+            </label>
+
+            <!-- Task assignee input -->
+            <label>
+                Assignee
+                <input
+                    id="assignee"
+                    type="text"
+                    placeholder="Enter assignee name..."
+                    required
+                />
+            </label>
+
+            <!-- Task status selection -->
+            <label>
+                Status
+                <select id="status" required>
+                    <option value="To Do">To Do</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Done">Done</option>
+                </select>
+            </label>
+
+            <!-- Submit button to add the task -->
+            <button type="submit" class="button">Create Task</button>
+        </form>
+    </main>
+
+    <!-- JavaScript file that handles POST request logic -->
+    <script src="/js/add.js"></script>
+
+</body>
+</html>

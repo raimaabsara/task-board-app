@@ -1,0 +1,200 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px 24px;
+    background: rgba(16, 59, 159, 0.85);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: large;
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+
+.navbar a:hover {
+    background: rgba(0, 0, 0, 0.06);
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+main h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 36px;
+}
+
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.10);
+}
+
+.label {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+.value {
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.taskList {
+    list-style: none;
+    padding-left: 0;
+}
+
+.taskItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    background: white;
+    transition: transform 0.12s ease;
+}
+
+.taskItem:hover {
+    transform: translateY(-1px);
+}
+
+.form {
+    max-width: 420px;
+    margin: 0 auto;
+    display: grid;
+    gap: 16px;
+}
+
+.form label {
+    font-weight: 600;
+}
+
+.form input,
+.form select,
+.form button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.form select {
+    padding-right: 44px;
+}
+
+.button {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+}
+
+.danger {
+    border-color: #a00;
+    color: #a00;
+}
+
+.message {
+    margin: 10px 0;
+    color: #333;
+}
+
+/* Task status colors */
+.status-todo {
+    background: #f2f4f7;
+    border-left: 6px solid #90a4ae;
+}
+
+.status-inprogress {
+    background: #fff8e1;
+    border-left: 6px solid #f9a825;
+}
+
+.status-done {
+    background: #e8f5e9;
+    border-left: 6px solid #2e7d32;
+}
+
+/* Dashboard status cards */
+
+.card.status-total {
+    background: #f3f1ff;
+    border-left: 6px solid #5e35b1;
+}
+
+.card.status-todo {
+    background: #f2f4f7;
+    border-left: 6px solid #90a4ae;
+}
+
+.card.status-inprogress {
+    background: #fff8e1;
+    border-left: 6px solid #f9a825;
+}
+
+.card.status-done {
+    background: #e8f5e9;
+    border-left: 6px solid #2e7d32;
+}
+
+.team-icon {
+    display: block;
+    margin: 0 auto 24px auto;
+    width: 140px;
+    opacity: 0.9;
+}
+
